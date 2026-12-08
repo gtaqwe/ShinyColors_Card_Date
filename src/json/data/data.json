@@ -488,6 +488,13 @@
         "cardDate": "2026-12-08",
         "cardImgName": "2040010300",
         "isProduceCard": false
+      },
+      {
+        "cardName": "【レトロナンバー283の響き】櫻木 真乃",
+        "cardCategory": "other",
+        "cardDate": "2026-12-08",
+        "cardImgName": "2040010290",
+        "isProduceCard": false
       }
     ],
     "S_UR": [
@@ -1648,6 +1655,13 @@
         "cardCategory": "casting",
         "cardDate": "2025-12-17",
         "cardImgName": "1040040140",
+        "isProduceCard": true
+      },
+      {
+        "cardName": "【３秒後は笑顔で】月岡 恋鐘",
+        "cardCategory": "twilight",
+        "cardDate": "2026-12-08",
+        "cardImgName": "1040040150",
         "isProduceCard": true
       }
     ],
@@ -3680,6 +3694,13 @@
         "cardDate": "2026-10-24",
         "cardImgName": "2040080240",
         "isProduceCard": false
+      },
+      {
+        "cardName": "【憧・憬・散・華】幽谷 霧子",
+        "cardCategory": "other",
+        "cardDate": "2026-12-08",
+        "cardImgName": "2040080270",
+        "isProduceCard": false
       }
     ],
     "S_UR": [
@@ -4131,6 +4152,13 @@
         "cardCategory": "twilight",
         "cardDate": "2026-11-10",
         "cardImgName": "2040090210",
+        "isProduceCard": false
+      },
+      {
+        "cardName": "【Hero’s High!!!!】小宮 果穂",
+        "cardCategory": "other",
+        "cardDate": "2026-12-08",
+        "cardImgName": "2040090230",
         "isProduceCard": false
       }
     ],
@@ -6774,6 +6802,13 @@
         "cardDate": "2026-10-24",
         "cardImgName": "2040150230",
         "isProduceCard": false
+      },
+      {
+        "cardName": "【想定外のラッキーデー】大崎 甜花",
+        "cardCategory": "event",
+        "cardDate": "2026-12-08",
+        "cardImgName": "2040150210",
+        "isProduceCard": false
       }
     ],
     "S_UR": [
@@ -9241,6 +9276,20 @@
         "cardDate": "2026-10-27",
         "cardImgName": "2040210180",
         "isProduceCard": false
+      },
+      {
+        "cardName": "【透ク】樋口 円香",
+        "cardCategory": "prelude",
+        "cardDate": "2026-12-08",
+        "cardImgName": "2040210200",
+        "isProduceCard": false
+      },
+      {
+        "cardName": "【獣性について】樋口 円香",
+        "cardCategory": "other",
+        "cardDate": "2026-12-08",
+        "cardImgName": "2040210240",
+        "isProduceCard": false
       }
     ],
     "S_UR": [
@@ -11410,6 +11459,13 @@
         "cardCategory": "limited",
         "cardDate": "2026-11-22",
         "cardImgName": "2040280100",
+        "isProduceCard": false
+      },
+      {
+        "cardName": "【一枚の思い出】郁田 はるき",
+        "cardCategory": "twilight",
+        "cardDate": "2026-12-08",
+        "cardImgName": "2040280110",
         "isProduceCard": false
       }
     ],
