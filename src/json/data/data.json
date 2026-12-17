@@ -153,6 +153,13 @@
         "cardDate": "2026-01-09",
         "cardImgName": "1040010130",
         "isProduceCard": true
+      },
+      {
+        "cardName": "【ひめやかに、夜を纏う】櫻木 真乃",
+        "cardCategory": "casting",
+        "cardDate": "2026-12-17",
+        "cardImgName": "1040010140",
+        "isProduceCard": true
       }
     ],
     "P_UR": [
@@ -9761,6 +9768,13 @@
         "cardDate": "2026-08-19",
         "cardImgName": "1040230110",
         "isProduceCard": true
+      },
+      {
+        "cardName": "【who are u?】市川 雛菜",
+        "cardCategory": "casting",
+        "cardDate": "2026-12-17",
+        "cardImgName": "1040230120",
+        "isProduceCard": true
       }
     ],
     "P_UR": [
@@ -9848,6 +9862,13 @@
         "cardCategory": "event",
         "cardDate": "2026-06-09",
         "cardImgName": "2030230090",
+        "isProduceCard": false
+      },
+      {
+        "cardName": "【Happy♡place】市川 雛菜",
+        "cardCategory": "event",
+        "cardDate": "2026-12-17",
+        "cardImgName": "2030230100",
         "isProduceCard": false
       }
     ],
