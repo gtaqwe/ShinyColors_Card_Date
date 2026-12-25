@@ -6399,6 +6399,13 @@
         "cardDate": "2026-12-18",
         "cardImgName": "2040140260",
         "isProduceCard": false
+      },
+      {
+        "cardName": "【貴方の隣に在る幸せ】大崎 甘奈",
+        "cardCategory": "limited",
+        "cardDate": "2026-12-25",
+        "cardImgName": "2040140230",
+        "isProduceCard": false
       }
     ],
     "S_UR": [
@@ -6843,6 +6850,13 @@
         "cardCategory": "event",
         "cardDate": "2026-12-08",
         "cardImgName": "2040150210",
+        "isProduceCard": false
+      },
+      {
+        "cardName": "【ALC.甜%】大崎 甜花",
+        "cardCategory": "limited",
+        "cardDate": "2026-12-25",
+        "cardImgName": "2040150220",
         "isProduceCard": false
       }
     ],
